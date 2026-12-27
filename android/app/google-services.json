@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "965555586372",
+    "project_id": "prueba2-appbanco",
+    "storage_bucket": "prueba2-appbanco.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:965555586372:android:1de84916ae93b5a6264311",
+        "android_client_info": {
+          "package_name": "com.banco.banco_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzx2HyEhY4pG7NamlM5v7stfmBYqtqlDA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
